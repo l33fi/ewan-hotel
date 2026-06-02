@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">فندق إيوان طيبة الفاخر | تجربة إقامة روحانية فاخرة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght=400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-stone-50 text-stone-800 overflow-x-hidden">
+
+    <nav class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all duration-300 border-b border-amber-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-black text-emerald-800 tracking-wide hover:scale-105 transition-transform duration-300 cursor-pointer">
+                <span id="nav-brand">إيوان طَيْبَة</span> 
+                <span class="text-xs font-normal text-amber-600 block -mt-1 font-serif">EWAN TAYBA HOTEL</span>
+            </div>
+            <div class="hidden md:flex space-x-reverse space-x-8 font-semibold text-stone-600" id="nav-links">
+                <a href="#about" id="lnk-about" class="hover:text-emerald-700 transition duration-300 relative nav-link">عن الفندق</a>
+                <a href="#rooms" id="lnk-rooms" class="hover:text-emerald-700 transition duration-300 relative nav-link">الأجنحة والغرف</a>
+                <a href="#dining" id="lnk-dining" class="hover:text-emerald-700 transition duration-300 relative nav-link">المطاعم الفاخرة</a>
+                <a href="#booking" id="lnk-booking" class="hover:text-emerald-700 transition duration-300 relative nav-link">الحجز الإلكتروني</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <button onclick="toggleLanguage()" id="lang-btn" class="text-sm font-bold border border-emerald-800/30 px-3 py-1.5 rounded-xl text-emerald-800 hover:bg-emerald-50 transition duration-300">English</button>
+                <a href="#booking" id="nav-book-btn" class="bg-emerald-800 text-amber-400 border border-amber-400/30 px-6 py-2.5 rounded-xl font-bold hover:bg-emerald-900 hover:text-amber-300 active:scale-95 transition-all duration-300 shadow-md">احجز إقامتك الآن</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative hero-bg text-white py-32 px-6 overflow-hidden min-h-[85vh] flex items-center">
+        <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/95 via-emerald-950/50 to-emerald-950/80 z-0"></div>
+        
+        <div class="container mx-auto max-w-4xl text-center relative z-10">
+            <span id="hero-badge" class="bg-amber-500/20 text-amber-400 text-xs font-bold px-4 py-2 rounded-full inline-block shadow-sm border border-amber-500/30">على بعد خطوات من المسجد النبوي الشريف</span>
+            <h1 class="text-4xl md:text-7xl font-black text-stone-100 mt-6 leading-tight" data-aos="fade-down" data-aos-duration="1200">
+                <span id="hero-title-1">حيث تلتقي</span> <span id="hero-title-2" class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">الالروحانية والرفاهية</span>
+            </h1>
+            <p id="hero-desc" class="text-lg md:text-xl text-stone-300 mt-8 leading-relaxed max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="300">
+                استمتع بإقامة استثنائية في قلب المدينة المنورة، واستيقظ على الإطلالات البانورامية الساحرة لساحات الحرم الشريف الشاسعة، مع تجربة كرم الضيافة الأصيل الممتد عبر الأجيال.
+            </p>
+            <div class="mt-12 flex flex-col sm:flex-row justify-center items-center gap-4" data-aos="zoom-in" data-aos-delay="600">
+                <a href="#booking" id="hero-btn-1" class="w-full sm:w-auto bg-amber-500 text-emerald-950 px-8 py-4 rounded-xl font-bold text-lg hover:bg-amber-400 hover:shadow-xl hover:shadow-amber-500/20 hover:-translate-y-1 active:translate-y-0 transition-all duration-300">التأكد من التوفر والأسعار</a>
+                <a href="#rooms" id="hero-btn-2" class="w-full sm:w-auto bg-transparent text-white border border-stone-400/60 px-8 py-4 rounded-xl font-bold text-lg hover:bg-white/10 hover:border-white transition duration-300">اكتشف الخيارات الملكية</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 container mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-left" data-aos-duration="1000">
+                <h2 class="text-3xl font-black text-emerald-950 relative inline-block">
+                    <span id="about-title">ملاذك السكني الفاخر بطيبة الطيبة</span>
+                    <span class="absolute w-12 h-1 bg-amber-500 bottom-[-8px] right-0 rounded" id="about-line"></span>
+                </h2>
+                <p id="about-desc" class="text-stone-600 mt-8 leading-relaxed text-lg">
+                    يقع فندق إيوان طيبة الفاخر في المنطقة المركزية الشمالية المواجهة لساحات الحرم النبوي. تم تصميم كل ركن في الفندق بدقة متناهية ليعكس الطراز المعماري الإسلامي الرفيع، مدمجاً بأحدث التقنيات ووسائل الراحة ليوفر لضيوف الرحمن والزوار تجربة سكنية ممتلئة بالهدوء والسلام النفسي.
+                </p>
+                <div id="about-quote" class="mt-8 border-r-4 border-amber-500 bg-amber-50 p-5 rounded-l-2xl text-emerald-950 font-medium text-base shadow-sm">
+                    "نحن لا نقدم مجرد غرف للإقامة؛ بل نهيئ لكِ ولعائلتك أجواءً إيمانية مريحة، متكاملة بخدمات الكونسيرج الفاخرة وخدمة الغرف على مدار الساعة."
+                </div>
+            </div>
+            
+            <div class="luxury-card rounded-3xl shadow-2xl overflow-hidden flex flex-col transform hover:scale-[1.02] transition-all duration-500 min-h-[380px]" data-aos="fade-right" data-aos-duration="1000">
+                <div class="w-full h-48 overflow-hidden relative">
+                    <img src="image.png" alt="Hospitality Layout" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8 text-white flex flex-col justify-center flex-grow text-right" id="hospitality-card-text">
+                    <span id="card-badge" class="text-xs text-amber-400 font-bold tracking-widest uppercase">امتيازات حصرية لضيوفنا</span>
+                    <h4 id="card-title" class="text-2xl font-bold mt-1 mb-2">استقبال بالقهوة السعودية الفاخرة والتمر العجوة</h4>
+                    <p id="card-desc" class="text-stone-200 text-sm leading-relaxed">منذ لحظة وصولك الأولى إلى بهو الفندق، ستختبر عراقة الحفاوة والترحيب بالبخور والقهوة الفاخرة المنعشة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rooms" class="py-24 bg-stone-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 id="rooms-heading" class="text-3xl font-black text-emerald-950">الأجنحة والغرف البانورامية</h2>
+                <p id="rooms-subheading" class="text-stone-500 mt-3">انقري فوق الفئة لتستكشفي تفاصيل الأثاث والإطلالة المباشرة على ساحات المسجد النبوي</p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-4 mb-12" data-aos="zoom-in">
+                <button onclick="switchRoomTab('deluxe')" id="btn-deluxe" class="room-tab-btn bg-emerald-800 text-amber-400 font-bold px-6 py-3 rounded-xl shadow-md transition-all duration-300">الغرفة الفاخرة (Deluxe)</button>
+                <button onclick="switchRoomTab('executive')" id="btn-executive" class="room-tab-btn bg-white text-stone-700 font-bold px-6 py-3 rounded-xl shadow-sm hover:bg-stone-50 transition-all duration-300">الجناح التنفيذي العائلي</button>
+                <button onclick="switchRoomTab('royal')" id="btn-royal" class="room-tab-btn bg-white text-stone-700 font-bold px-6 py-3 rounded-xl shadow-sm hover:bg-stone-50 transition-all duration-300">الجناح الملكي البانورامي</button>
+            </div>
+
+            <div class="bg-white p-6 md:p-8 rounded-3xl shadow-xl border border-stone-200/60 max-w-5xl mx-auto min-h-[380px] grid grid-cols-1 md:grid-cols-2 gap-8 items-center" id="room-box" data-aos="fade-up">
+                <div class="w-full h-64 md:h-full min-h-[260px] rounded-2xl overflow-hidden shadow-sm relative">
+                    <img id="room-img-element" src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80" alt="Room Layout" class="w-full h-full object-cover duration-500 opacity-100">
+                </div>
+                <div id="room-content-area" class="transition-all duration-500 transform translate-y-0 opacity-100 flex flex-col justify-center text-right">
+                    <span id="room-meta-txt" class="text-amber-600 font-bold text-sm block mb-1">المميزات: سرير كينج فخم | إنترنت سريع | إطلالة مدينة جزئية</span>
+                    <h3 id="room-title-txt" class="text-2xl font-black text-emerald-900 mb-4">الغرفة الفاخرة المطلة على معالم طيبة الطيبة</h3>
+                    <p id="room-desc-txt" class="text-stone-600 leading-relaxed text-base">غرفة واسعة بمساحة 45 متراً مربعاً مجهزة بأفخم أنواع الأثاث والسجاد الفاخر، تحتوي على شاشة ذكية، آلة صنع القهوة المخصصة، وحمام رخامي متكامل ومصممة لتوفر أعلى مستويات الهدوء والراحة الجسدية والنفسية بعد أداء المناسك.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dining" class="py-24 container mx-auto px-6">
+        <div class="text-center max-w-xl mx-auto mb-16">
+            <h2 id="dining-heading" class="text-3xl font-black text-emerald-950">تذوق أشهى المأكولات العالمية والحجازية</h2>
+            <p id="dining-subheading" class="text-stone-600 mt-3">مطاعم حائزة على جوائز عالمية لتقديم بوفيهات ممتدة تلائم أذواق ضيوفنا الكرام من جميع دول العالم</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="border border-stone-200 p-8 rounded-2xl bg-white shadow-sm hover:-translate-y-2 hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                <div class="text-3xl mb-4"></div>
+                <h4 id="din-title-1" class="font-bold text-xl text-emerald-900 mb-3">مطعم "الروضة" الشرقي</h4>
+                <p id="din-desc-1" class="text-stone-600 text-sm leading-relaxed">يقدم تشكيلة غنية وفخمة من المأكولات الشرقية، الطواجن العربية الأصيلة، والمخبوزات الحجازية الساخنة يومياً في بوفيه الإفطار والعشاء.</p>
+            </div>
+            <div class="border border-stone-200 p-8 rounded-2xl bg-white shadow-sm hover:-translate-y-2 hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                <div class="text-3xl mb-4"></div>
+                <h4 id="din-title-2" class="font-bold text-xl text-emerald-900 mb-3">مقهى "المَجْلس" بالبهو</h4>
+                <p id="din-desc-2" class="text-stone-600 text-sm leading-relaxed">مكانك المثالي للاسترخاء واحتساء أفخم أنواع الشاي والقهوة المختصة والتمور الفاخرة، مع إطلالة هادئة ومريحة وتصميم تراثي جذاب.</p>
+            </div>
+            <div class="border border-stone-200 p-8 rounded-2xl bg-white shadow-sm hover:-translate-y-2 hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+                <div class="text-3xl mb-4"></div>
+                <h4 id="din-title-3" class="font-bold text-xl text-emerald-900 mb-3">خدمات التوصيل الفاخرة</h4>
+                <p id="din-desc-3" class="text-stone-600 text-sm leading-relaxed">نوفر سيارات خاصة فاخرة وسائقين مؤهلين لتأمين تنقلاتك من وإلى مطار الأمير محمد بن عبدالعزيز الدولي ومحطة قطار الحرمين السريع بآمان وسرعة.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-24 bg-emerald-900 text-white relative">
+        <div class="container mx-auto px-6 max-w-xl relative z-10">
+            <h2 id="book-heading" class="text-3xl font-black text-center text-amber-400">بوابة الحجز والتأكيد اللحظي</h2>
+            <p id="book-subheading" class="text-emerald-100 text-center text-sm mt-3 mb-12">اضمن إقامتك المباشرة والآمنة الآن بأفضل الأسعار المتاحة وبدون رسوم مخفية</p>
+            
+            <div id="booking-card-container" class="bg-white text-stone-800 p-8 md:p-10 rounded-3xl shadow-2xl transition-all duration-500">
+                <form id="hotel-booking-form" class="space-y-6">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label id="lbl-checkin" class="block text-xs font-bold text-stone-700 mb-2">تاريخ تسجيل الوصول</label>
+                            <input id="checkin-date" type="date" required class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 focus:outline-none text-sm bg-stone-50 transition">
+                        </div>
+                        <div>
+                            <label id="lbl-checkout" class="block text-xs font-bold text-stone-700 mb-2">تاريخ تسجيل المغادرة</label>
+                            <input id="checkout-date" type="date" required class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 focus:outline-none text-sm bg-stone-50 transition">
+                        </div>
+                    </div>
+                    <div>
+                        <label id="lbl-roomtype" class="block text-xs font-bold text-stone-700 mb-2">نوع الجناح أو الغرفة المطلوبة</label>
+                        <select id="room-type-select" class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 focus:outline-none text-sm bg-stone-50 cursor-pointer">
+                            <option value="deluxe" id="opt-deluxe">غرفة فاخرة مطلة على المدينة (Deluxe Room)</option>
+                            <option value="executive" id="opt-executive">جناح تنفيذي عائلي مطل على الحرم (Executive Suite)</option>
+                            <option value="royal" id="opt-royal">جناح ملكي بانورامي مواجه للروضة الشريفة (Royal Haram View)</option>
+                        </select>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label id="lbl-adults" class="block text-xs font-bold text-stone-700 mb-2">عدد الضيوف البالغين</label>
+                            <select id="select-adults" class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:ring-2 focus:ring-emerald-600 text-sm bg-stone-50">
+                                <option value="1">1 بالغ</option>
+                                <option value="2" selected>2 بالغين</option>
+                                <option value="3">3 بالغين</option>
+                                <option value="4">4 بالغين</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label id="lbl-children" class="block text-xs font-bold text-stone-700 mb-2">عدد الأطفال</label>
+                            <select id="select-children" class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:ring-2 focus:ring-emerald-600 text-sm bg-stone-50">
+                                <option value="0" selected>بدون أطفال</option>
+                                <option value="1">طفل واحد</option>
+                                <option value="2">طفلين</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label id="lbl-name" class="block text-xs font-bold text-stone-700 mb-2">اسم الضيف الكامل (كما في جواز السفر / الهوية)</label>
+                        <input id="guest-name" type="text" required placeholder="مثال: فرح حسين عيسى" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-emerald-600 text-sm bg-stone-50 transition">
+                    </div>
+                    
+                    <button type="button" onclick="submitHotelBooking()" id="submit-book-btn" class="w-full luxury-card text-white font-bold py-4 rounded-xl hover:opacity-95 hover:shadow-lg active:scale-[0.98] transition-all duration-300 text-base mt-2">
+                        تأكيد الحجز اللحظي الآمن
+                    </button>
+                </form>
+
+                <div id="booking-success-area" class="hidden text-center py-12 px-4 space-y-4 animate-[modalZoom_0.4s_ease-out]">
+                    <div class="w-20 h-20 bg-amber-100 text-amber-600 rounded-full flex items-center justify-center text-4xl font-bold mx-auto"></div>
+                    <h3 id="success-heading" class="text-2xl font-black text-emerald-900">مبارك، تم تأكيد حجزكِ بنجاح!</h3>
+                    <p id="success-msg-box" class="text-stone-600 max-w-sm mx-auto text-sm leading-relaxed">
+                        أهلاً بكِ في رحاب المدينة المنورة، لقد تم تأكيد حجز جناحك وبانتظار تشريفكِ لنا للاستمتاع بروحانية الإقامة.
+                    </p>
+                    <div id="success-code" class="p-3 bg-stone-100 rounded-xl text-xs text-stone-500 font-mono">رقم تأكيد الحجز الإلكتروني: ET-2026-9843</div>
+                    <button onclick="resetHotelForm()" id="success-reset-btn" class="mt-6 text-emerald-700 font-bold hover:text-emerald-900 text-sm block mx-auto underline transition">
+                        تعديل البيانات أو إجراء حجز آخر
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-950 text-stone-500 py-12 px-6 border-t border-stone-900">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-right" id="footer-right">
+                <p class="text-white font-bold text-xl">فندق إيوان طيبة الفاخر</p>
+                <p class="text-xs mt-1 text-amber-500/80">المنطقة المركزية الشمالية، على بعد 50 متراً من ساحات الحرم النبوي</p>
+            </div>
+            <div class="text-sm text-center md:text-left">
+                <p id="footer-left">&copy; 2026 فندق إيوان طيبة. جميع الحقوق محفوظة لضيوف الرحمن.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
